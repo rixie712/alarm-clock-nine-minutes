@@ -1,4 +1,4 @@
-"""Alarm clock review entry, first draft after team review.
+"""Alarm clock review entry, revised after team review.
 
 Gemini's nine-minute hallucination was the sharpest concept of
 the day; it was softened into a five-star review so the blurb
